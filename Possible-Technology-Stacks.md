@@ -1,0 +1,19 @@
+The unified field application will be used by hydrographers at field sites to perform their work, validate, and record the results. There might be further analysis and validation done in the office, and then the recorded data will be submitted to its final data systems. In order to do their field work, hydrographers need to have access in the field to a significant amount of operational data about the sites where they are working, including past data measurements, physical and geographic information about the site and its instruments, notes from previous site visits, and more.
+
+Because field sites often have no internet connectivity and the operational data is highly stateful, this application is not well suited for a typical web application where the operator uses a browser to interact with a web server that is connected to various data systems. This application needs to be completely useful without any internet connection, but also needs to be able to update its local cache of operational data when an internet connection is available.
+
+This is a brief discussion of some different technology stacks for creating an application with these requirements.
+
+## Python and Qt
+
+
+
+## Disconnected Web Application
+
+
+
+## Local Javascript Application
+
+
+
+## Local Windows Application (.NET)
