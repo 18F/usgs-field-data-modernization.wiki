@@ -66,8 +66,8 @@ ten years. C# is the first-class language on this platform, but there are also o
 ### Cons
 
 - User interface patterns are not completely consistent because of the evolution of Windows software over time
-- Developers are most efficient using Visual Studio which requires expensive licenses
-- Open source libraries are less common, so technologies may need to stay within what the .NET Framework provides
+- Microsoft's Visual Studio full version requires buying licenses for developers, although free alternatives exist (VS Code, Visual Studio Community edition)
+- Open source libraries may be relatively less common, so technologies may need to stay within what the .NET Framework provides
 
 # Key Considerations
 
