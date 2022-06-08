@@ -71,4 +71,6 @@ ten years. C# is the first-class language on this platform, but there are also o
 
 # Key Considerations
 
-All of the technology stacks listed above can be effectively used to make a modern desktop application that will serve hydrographers well in the field. The key to making that application great for users is the research and design work that is done, not the technology that the application is built on.  The key factors to consider when choosing the technology stack are (1) the confidence and comfort of the vendor team for working in that environment and (2) the comfort and commitment of USGS ETO for supporting an application in that language over the long term.
+All of the technology stacks listed above can be effectively used to make a modern desktop application that will serve hydrographers well in the field. The key to making that application great for users is the research and design work that is done, not the technology that the application is built on.  
+
+Instead, the key factors to consider when choosing the technology stack are (1) the confidence and comfort of the vendor team for working in that environment and (2) the comfort and commitment of USGS ETO for supporting an application in that language over the long term. With those two factors combined with effective user-centered research and design, this application can be successful at fulfilling its vision.
