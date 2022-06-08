@@ -46,15 +46,29 @@ With the success of Javascript for web applications, there have been efforts to 
 - Javascript, HTML, and CSS are very popular languages for application development
 - Javascript developers are widely available
 - HTML user interface patterns are familiar to users from their usage in common web applications
+- Applications can access the local filesystem, both files and directories
 
 ### Cons
 
 - Electron, while successful with some applications, is not as widely used as browser-based Javascript environments
-- 
+- Multi-window workflows are not as immediately supported as single-page web-like patterns.
 
 ## Local Windows Application (.NET)
 
+Finally, for desktop applications, there is a great deal of experience and support for building these applications on Microsoft's .NET platform. This is the language and user interface patterns that have supported many ordinary Windows applications over the last 
+ten years. C# is the first-class language on this platform, but there are also opportunities to use Javascript and VisualBasic in some situations. USGS has some experience with building .NET applications and an existing commitment to Windows as a platform.
 
 ### Pros
 
+- Very mature platform for desktop application development
+- C# developers are readily available
+
 ### Cons
+
+- User interface patterns are not completely consistent because of the evolution of Windows software over time
+- Developers are most efficient using Visual Studio which requires expensive licenses
+- Open source libraries are less common, so technologies may need to stay within what the .NET Framework provides
+
+# Key Considerations
+
+All of the technology stacks listed above can be effectively used to make a modern desktop application that will serve hydrographers well in the field. The key to making that application great for users is the research and design work that is done, not the technology that the application is built on.  The key factors to consider when choosing the technology stack are (1) the confidence and comfort of the vendor team for working in that environment and (2) the comfort and commitment of USGS ETO for supporting an application in that language over the long term.
