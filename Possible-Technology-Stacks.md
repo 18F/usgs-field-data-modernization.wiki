@@ -39,10 +39,18 @@ Browser-based web applications can run without internet connectivity by opening 
 
 ## Local Javascript Application
 
+With the success of Javascript for web applications, there have been efforts to bring the same runtimes to the desktop. Electron and React Native are two of the more popular frameworks for making Javascript desktop applications. In some ways, this option is a balance between the previous two options. Electron allows access to the local file system for storing operational data (most easily in JSON format) while also using the very common Javascript, HTML, and CSS languages that are also used for web applications. Electron has a track record of success in many popular desktop applications including Slack and the Atom and Visual Studio Code text editors.
 
 ### Pros
 
+- Javascript, HTML, and CSS are very popular languages for application development
+- Javascript developers are widely available
+- HTML user interface patterns are familiar to users from their usage in common web applications
+
 ### Cons
+
+- Electron, while successful with some applications, is not as widely used as browser-based Javascript environments
+- 
 
 ## Local Windows Application (.NET)
 
