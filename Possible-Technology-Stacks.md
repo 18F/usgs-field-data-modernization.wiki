@@ -66,8 +66,7 @@ ten years. C# is the first-class language on this platform, but there are also o
 ### Cons
 
 - User interface patterns are not completely consistent because of the evolution of Windows software over time
-- Microsoft's Visual Studio full version requires buying licenses for developers, although free alternatives exist (VS Code, Visual Studio Community edition)
-- Open source libraries may be relatively less common, so technologies may need to stay within what the .NET Framework provides
+- Microsoft's Visual Studio Community Edition is free, but if you need more features, there are paid licenses for the Professional or Enterprise editions
 
 # Key Considerations
 
