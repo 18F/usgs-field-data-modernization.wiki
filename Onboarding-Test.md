@@ -284,15 +284,15 @@ prioritize the**
 -   Familiarity with Enterprise Technology Office (ETO) standards and
     processes.
 
-**\*\*Tech Lead Job Description\*\***
+**Tech Lead Job Description**
 
 --
 
-**\# Code of Conduct**
+# Code of Conduct
 
 We abide by the Technology Transformation Service\'s Code of Conduct
 
-\## What we strive for
+## What we strive for
 
 We strive to create a welcoming and inclusive culture that empowers
 people to provide outstanding public service. That kind of atmosphere
@@ -324,7 +324,7 @@ encourage you to look to these principles for guidance:
     effort to say people\'s names correctly and refer to them by their
     stated pronouns.
 
-\## Unacceptable Behavior
+## Unacceptable Behavior
 
 To help colleagues understand the kinds of behaviors that are illegal or
 run counter to the culture we seek to foster, we\'ve listed below
@@ -332,8 +332,8 @@ actions that violate federal law and GSA policy. We\'ve also included
 steps to take if you encounter behavior that runs contrary to this
 policy.
 
-**\### Sexual and non-sexual harassment and misconduct, as defined in
-GSA Order ADM 2325.8 Section 3(a), (b) and (c).**
+### Sexual and non-sexual harassment and misconduct, as defined in
+GSA Order ADM 2325.8 Section 3(a), (b) and (c).
 
 -   Unwelcome verbal or written comment or physical conduct based on:
 
@@ -365,13 +365,10 @@ GSA Order ADM 2325.8 Section 3(a), (b) and (c).**
 
     -   or political affiliation.
 
-```{=html}
-<!-- -->
-```
 -   Retaliating against anyone who files a formal complaint that someone
     has violated GSA anti-harassment policies.
 
-**\### Conduct Unbecoming a Federal Employee**
+### Conduct Unbecoming a Federal Employee
 
 Federal employees can be subject to appropriate discipline, up to and
 including removal, for conduct unbecoming a federal employee, which is
@@ -382,12 +379,12 @@ remarks, which do not rise to the level of sexual harassment under the
 employment discrimination laws, nonetheless can be considered conduct
 unbecoming a federal employee.
 
-**\### Other Unacceptable Behavior**
+### Other Unacceptable Behavior
 
 Sustained disruption of meetings, talks, or discussions, including chat
 rooms.
 
-Mocking someone\'s real or perceived accent or first language.
+Mocking someone's real or perceived accent or first language.
 
 Repeatedly interrupting or talking over other people in meetings and
 discussions.
@@ -400,13 +397,11 @@ Using emoji or creation of custom emoji for unacceptable behavior.
 
 You can find a bit more detail in the
 
---
+# Resources
 
-**\# Resources**
+## USGS
 
-\## USGS
-
-\## 18F
+## 18F
 
 -   Product owner job description
 
