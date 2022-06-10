@@ -1,6 +1,4 @@
-**USGS Wiki - Onboarding**
-
-**\# Onboarding (How we work)**
+# Onboarding (How we work)
 
 When handing off a project, there is always some disruption to the
 smooth process and rhythm built by the prior team. Product teams work
@@ -14,46 +12,35 @@ This section attempts to balance the need to pause and bring the new
 team up to speed against maintaining the project momentum of the prior
 team.
 
---
+# Onboarding check-list
 
-**\# Onboarding check-list**
+- [ ]  Hold a contract kick-off
 
--   Hold a contract kick-off
+- [ ]  Get to know your Vendor
 
--   Get to know your Vendor
+    - [ ]  What do they see as their strengths?
 
-    -   What do they see as their strengths?
+    - [ ]  How does their team map w/ the current USGS team?
 
-    -   How does their team map w/ the current USGS team?
+    - [ ]  What are their expectations of our working relationship?
 
-    -   What are their expectations of our working relationship?
+    - [ ]  Ideal pacing for day-to-day interactions?
 
-    -   Ideal pacing for day-to-day interactions?
-
-    -   How do they plan to set out to achieve the goals they set out in
+    - [ ]  How do they plan to set out to achieve the goals they set out in
         the proposal?
+-  [ ] Establish team charter
 
-```{=html}
-<!-- -->
-```
--   Establish team charter
+- [ ]  Make sure every team member is onboard to the project
 
--   Make sure every team member is onboard to the project
+    - [ ]  Review the project
 
-    -   Review the project
+    - [ ]  What's been done so far
 
-    -   What's been done so far
+    - [ ]  Develop next steps
 
-    -   Develop next steps
+- [ ]   Make sure the team has access to what they need
 
-```{=html}
-<!-- -->
-```
--   Make sure the team has access to what they need
-
---
-
-**\# Contract kick-off**
+# Contract kick-off
 
 A thoughtful post-award kick-off meeting should introduce new team
 members, empower the government product owner, plan next steps, and get
@@ -63,64 +50,56 @@ project and what's been done. Please visit for more details.
 
 Goals of a contract kick-off include:
 
--   **\*\*Make introductions:\*\* **Start building a new team by getting
+-   **Make introductions:** Start building a new team by getting
     everybody acquainted.
 
--   **\*\*Share vision:\*\* **Make sure everyone understands the work's
+-   **Share vision:** Make sure everyone understands the work's
     purpose and impact.
 
--   **\*\*Establish roles:\*\* **Determine who will play what role on
+-   **Establish roles:** Determine who will play what role on
     the agency and contractor teams; clarify the lanes for the
     Contracting Officer, Contracting Officer's Representative (COR), and
     product owner (PO); outline escalation paths.
 
--   **\*\*Publicly empower the product owner:\*\* **Make it clear to the
+-   **Publicly empower the product owner:** Make it clear to the
     team that the product owner is empowered to make decisions, that
     they are the agency's go-to person, and that the agency expects the
     product to evolve over time through learning and iteration with
     users.
 
--   **\*\*Make time for the contractual kick-off:\*\* **If this is held
+-   **Make time for the contractual kick-off:** If this is held
     as a single meeting, cover whatever the CO would like to discuss
     ---this can include security, legal concerns, and the COR's and the
     CO's contractual responsibilities.
 
--   **\*\*Establish initial working practices:\*\* **Discuss
-    folks'preferred communication methods and working hours; plan tools
+-   **Establish initial working practices:** Discuss
+    folks' preferred communication methods and working hours; plan tools
     and technology.
 
--   **\*\*Plan next steps:\*\*** Pick a few action-oriented tasks that
+-   **Plan next steps:** Pick a few action-oriented tasks that
     get the team started on a positive cadence (e.g. scheduling Agile
     cadence, user research, technical prototype, etc.)
 
--   **\*\*Get folks excited:\*\* **Set the relationship off on the right
+-   **Get folks excited:** Set the relationship off on the right
     foot, with the team leaving excited and energized.
 
---
-
-**\# Team Charter**
+# Team Charter
 
 Collaboratively discuss and establish the following...
 
-\## General
+## General
 
--   Purpose Of the Project
+-  Purpose Of the Project
 
     -   State the reasons for the team's formation and the purpose of
         the project. Who are your stakeholders, and what are their
         expectations of and for the team?
 
-```{=html}
-<!-- -->
-```
 -   Goals
 
     -   What are the team's project, process, and quality goals? To what
         level of performance are team members willing to commit?
 
-```{=html}
-<!-- -->
-```
 -   Member Roles and Responsibilities
 
 -   Ground Rules
@@ -139,9 +118,6 @@ Collaboratively discuss and establish the following...
     -   What kind of participation and level of commitment do you expect
         from one another?
 
-```{=html}
-<!-- -->
-```
 -   Potential Barriers and Coping Strategies
 
     -   What barriers to effective teamwork might potentially arise in
@@ -151,9 +127,6 @@ Collaboratively discuss and establish the following...
     -   What problems with team dynamics have you experienced in the
         past, and how will you handle them if they come up again?
 
-```{=html}
-<!-- -->
-```
 -   Standards of practice
 
     -   How is work accepted
@@ -161,16 +134,13 @@ Collaboratively discuss and establish the following...
         -   How is work reviewed, delivered, and accepted? Who needs to
             be involved?
 
-    ```{=html}
-    <!-- -->
-    ```
     -   Communication tools
 
         -   What does the team use to communicate? Is it email, Slack,
             Microsoft Teams? Which avenues of communication should be
             used for quick calls vs meetings vs deliverables?
 
-\## Team practice
+## Team practice
 
 How can we best work together?
 
@@ -181,16 +151,12 @@ How can we best work together?
         -   What do you know that will come in handy in this project?
             (subject matter, processes, tools, etc)
 
-    ```{=html}
-    <!-- -->
-    ```
+    
     -   What are your hopes for this project?
 
     -   What are your worries about this project?
 
-```{=html}
-<!-- -->
-```
+
 -   What makes you happy? What makes you grumpy?
 
 -   When you're feeling grumpy, how can we tell? What should we do to
@@ -208,15 +174,13 @@ How can we best work together?
 
     -   Morning to evening
 
-```{=html}
-<!-- -->
-```
+
 -   What working habits are important to you?
 
 -   Do you have any special needs or accomodations the team can help
     with?
 
-\## Roles
+## Roles
 
 **Product Owner Job Description-Final**
 
