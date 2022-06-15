@@ -1,3 +1,5 @@
 - [Home](https://github.com/18F/usgs-field-data-modernization/wiki)
 - Technology
   - [Technology Stacks](https://github.com/18F/usgs-field-data-modernization/wiki/Possible-Technology-Stacks)
+  - [Modular Architecture] (https://github.com/18F/usgs-field-data-modernization/wiki/Modular-Architecture)
+  - [Data Flow Diagram] (https://github.com/18F/usgs-field-data-modernization/wiki/Data-Flow-Diagram)
