@@ -1,5 +1,3 @@
-# Background and overview
-
 ## Problem space
 Created by an act of Congress in 1879, USGS has evolved over the decades matching its talent and knowledge to the progress of science and technology. USGS is the sole science agency for the Department of the Interior. It is sought out by thousands of partners and customers for its natural science expertise and its vast earth and biological data holdings. 
 
