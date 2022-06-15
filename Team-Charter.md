@@ -25,3 +25,21 @@ Collaboratively discuss and establish the following…
     * What does the team use to communicate? Is it email, Slack, Microsoft Teams? Which avenues of communication should be used for quick calls vs meetings vs deliverables?
 
 ***
+## Team practice
+How can we best work together?
+* Team alignment
+  - What are you really good at?
+    * What do you know that will come in handy in this project? (subject matter, processes, tools, etc)
+  - What are your hopes for this project?
+  - What are your worries about this project?
+* What makes you happy? What makes you grumpy?
+* When you’re feeling grumpy, how can we tell? What should we do to help?
+* What is your working style?
+  - Concrete tasks to abstract tasks
+  - Manage me to leave me alone
+  - Working in groups to alone
+  - Video to text
+  - Morning to evening
+* What working habits are important to you?
+* Do you have any special needs or accommodations the team can help with?
+
