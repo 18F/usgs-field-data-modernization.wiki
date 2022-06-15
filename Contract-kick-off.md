@@ -1,4 +1,4 @@
-* A thoughtful post-award kick-off meeting should introduce new team members, empower the government product owner, plan next steps, and get the team excited about the upcoming work. A contract kick-off should not replace a project kick-off, where you may go into more detail on the project and what’s been done. Please visit [18F’s De-risking guide’s page on kick-off meetings](https://derisking-guide.18f.gov/federal-field-guide/doing-the-work/#host-an-effective-post-award-kick-off-meeting-to-energize-folks-for-the-work-to-come) for more details.
+A thoughtful post-award kick-off meeting should introduce new team members, empower the government product owner, plan next steps, and get the team excited about the upcoming work. A contract kick-off should not replace a project kick-off, where you may go into more detail on the project and what’s been done. Please visit [18F’s De-risking guide’s page on kick-off meetings](https://derisking-guide.18f.gov/federal-field-guide/doing-the-work/#host-an-effective-post-award-kick-off-meeting-to-energize-folks-for-the-work-to-come) for more details.
 
 Goals of a contract kick-off include:
 
