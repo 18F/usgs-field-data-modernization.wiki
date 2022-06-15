@@ -41,7 +41,7 @@ Listed below is  a product roadmap template that has a description of each secti
 
 [Example of Product Roadmap](https://app.mural.co/t/gsa6/m/gsa6/1646080714548/63e22c5d46f3e3a474665d8df66cb2a5ee69a45a?sender=u269bdaee9ae50243464c0527)
 
-##Risks
+## Risks
 
 These factors need to be in place to prevent risk factors from coming into play: 
 * A  Federal employee should be obtained as Product Owner.
