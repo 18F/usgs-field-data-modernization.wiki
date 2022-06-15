@@ -1,4 +1,3 @@
-# Code of Conduct
 We abide by the Technology Transformation Service's Code of Conduct
 
 ## What we strive for
