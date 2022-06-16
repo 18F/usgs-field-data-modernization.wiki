@@ -1,3 +1,4 @@
+A team charter is a document that aligns the team to practices and principles. It’s a living document that should be worked on, reviewed, and signed off on by every individual of the team. This [team charter template](https://doimspp.sharepoint.com/:w:/s/usgs-Unified-Field-Data-Collection-App/EffrVpAosJNHuR14NCTA3GUBtvnd5mryMreX5hH6QaVb4Q?e=B1xCIn) can serve as a jumping off point. 
 
 Collaboratively discuss and establish the following…
 
