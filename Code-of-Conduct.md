@@ -1,4 +1,4 @@
-We abide by the Technology Transformation Service's Code of Conduct
+We abide by the [Technology Transformation Service's Code of Conduct](https://handbook.tts.gsa.gov/about-us/code-of-conduct/).
 
 ## What we strive for
 We strive to create a welcoming and inclusive culture that empowers people to provide outstanding public service. That kind of atmosphere requires an open exchange of ideas balanced by thoughtful guidelines. If we have only openness, colleagues who are on the receiving end of thoughtless or intentionally hurtful comments and behavior may reasonably withdraw. If we have overly intrusive guidelines, people may feel unwelcome.
@@ -44,4 +44,4 @@ Repeatedly interrupting or talking over other people in meetings and discussions
 Negative or offensive remarks based on gender expression, mental illness, socioeconomic status or background, neuro(a)typicality, physical appearance, or body size.
 Using emoji or creation of custom emoji for unacceptable behavior.
 
-You can find a bit more detail in the [TTS Handbook](https://handbook.tts.gsa.gov/about-us/code-of-conduct/)
+You can find a bit more detail in the [TTS Handbook](https://handbook.tts.gsa.gov/about-us/code-of-conduct/).
