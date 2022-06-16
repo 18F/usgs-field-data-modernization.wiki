@@ -1,4 +1,3 @@
-# Top line observations
 This is a high-level summary of what stood out to us after the research and conversations we had during the Path Analysis stage with USGS hydrographers, LDMs, and PO and developers of existing field data collection software. We want to emphasize that USGS still has more research to do so some of these ideas may change as they learn more. Please review our [final readout document](https://doimspp.sharepoint.com/:b:/r/sites/usgs-Unified-Field-Data-Collection-App/Shared[%E2%80%A6]0Modernization%20Final%20Readout.pdf?csf=1&web=1&e=8EEB4m) from the Path Analysis for more detail to our research findings and recommendations.
 
 **Everything is connected**
