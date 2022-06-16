@@ -45,7 +45,7 @@ How can we best work together?
 ## Roles
 A typical product team requires a product owner and tech lead, but may also comprise of developers, user experience designers, researchers, business analysts, QA and support staff, etc. It’s important to define each team member’s roles and responsibilities in a team charter. Below are details of responsibilities of a product owner and a tech lead, which we explored with the USGS team. Please view the [product owner job description ](https://doimspp.sharepoint.com/:w:/s/usgs-Unified-Field-Data-Collection-App/ET2Lzmp2S-JLmOjBUAJhJlIB8f97nU4GDp4f5BncQcZ4xA?e=dqcDla)and [tech lead job description](https://doimspp.sharepoint.com/:w:/s/usgs-Unified-Field-Data-Collection-App/ERo1a22jjlhBpYPATPlcUVEB8L8LRg4-xPO5jcDHRhijrg?e=VeCdl2) to read more details.
 
-## Product Owner responsibilities
+### Product Owner responsibilities
 This individual will maintain the product vision, organize sprints and prioritize the
 Backlog, understand user pain points.    
 
@@ -62,7 +62,7 @@ Backlog, understand user pain points.
 * Align product release and set expectations for delivery of new functionalities with business needs.
 * Help the team identify risks to ensure they are delivering the most value.
 
-## Tech Lead responsibilities
+### Tech Lead responsibilities
 Oversee the development of high-quality, well-tested, maintainable code across an entire project life cycle, using modern software development best practices.
 
 
