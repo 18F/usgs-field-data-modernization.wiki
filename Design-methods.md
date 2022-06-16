@@ -61,7 +61,7 @@ How to do it:
 4. Give the groups a name (this is the theme).
 
 
-**Comparative Analysis* 
+**Comparative Analysis** 
 This is a detailed review of existing experiences provided either by direct competitors or by related agencies or services.
 
 Best for when you want to identify opportunities, gaps in other services, and potential design patterns to adopt or avoid.
@@ -73,7 +73,7 @@ How to do it:
 4. Find design patterns that you can adopt or avoid.
 
 
-**Journey Mapping* 
+**Journey Mapping**
 This is a way to illustrate the touchpoints of an experience (service, app).
 
 Best for when you want to illustrate the vastness of a customer journey from start to finish.
@@ -87,7 +87,7 @@ How to do it:
 ## Make
 The next stage in this is Make, where you take what you’ve learned and synthesized and create testable designs.
 
-**Prototyping* 
+**Prototyping** 
 This is typically a rudimentary version, either static or functional, of something that exhibits realistic form and function.
 
 Best for when you want to enable direct examination of a design concept’s viability and to gain feedback on users’ intentions and various design elements.
@@ -101,7 +101,7 @@ How to do it:
 ## Validate
 The Validate stage is a natural extension from Make. This is where you test (and retest) your designs with users to help build the best possible product. 
 
-**Usability testing* 
+**Usability testing** 
 This is observing people attempting to use a product.
 
 Best for when you want to learn about a given design’s challenges, opportunities, and successes.
