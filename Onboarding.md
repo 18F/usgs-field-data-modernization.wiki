@@ -1,9 +1,8 @@
-# Onboarding (How we work)
 When handing off a project, there is always some disruption to the smooth process and rhythm built by the prior team. Product teams work best when each individual contributor understands how their work fits into the bigger picture. In addition, the team and the product owner need to develop a healthy working relationship that balances some accountability to produce good outcomes with a safe space to share uncomfortable truths.
 
 This section attempts to balance the need to pause and bring the new team up to speed against maintaining the project momentum of the prior team.
 
-## Onboarding check-list
+# Onboarding check-list
 - [ ] Hold a contract kick-off
 - [ ] Get to know your Vendor
   - [ ] What do they see as their strengths?
