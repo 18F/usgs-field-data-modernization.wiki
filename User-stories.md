@@ -19,10 +19,13 @@ Example:
 As a hotel guest, I want to be able to cancel a reservation so that I can make updates to my vacation plans if they change.
 
 **As a…**
+
 User stories are anchored by a user type, which helps the team understand who will be using a feature. It also helps clarify who should be asked to participate in user research sessions once something needs to be tested. 
 
 **I want to…**
+
 This part of the user story is focused on an action that addresses the problem that a particular user is experiencing. It may be difficult to try not to prematurely decide on a solution. You want to try to focus more on the problem than any individual solution.
 
 **So that I can…**
+
 The third part of the user story gives the motivation of why we’re doing this, which answers the question of why a feature might be important. You always want to avoid stating the benefit as something someone else needs
