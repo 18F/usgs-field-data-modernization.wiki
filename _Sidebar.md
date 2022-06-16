@@ -9,3 +9,7 @@
   - [Technology stacks](https://github.com/18F/usgs-field-data-modernization/wiki/Possible-Technology-Stacks)
   - [Modular architecture](https://github.com/18F/usgs-field-data-modernization/wiki/Modular-Architecture)
   - [Data flow diagram](https://github.com/18F/usgs-field-data-modernization/wiki/Data-Flow-Diagram)
+- [Design](https://github.com/18F/usgs-field-data-modernization/wiki/Intro-to-design)
+  - [Design methods](https://github.com/18F/usgs-field-data-modernization/wiki/Design-methods)
+  - [Planning your research](https://github.com/18F/usgs-field-data-modernization/wiki/Planning-your-research)
+  - [User stories](https://github.com/18F/usgs-field-data-modernization/wiki/User-stories)
