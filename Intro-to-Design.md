@@ -23,3 +23,6 @@ We highly recommend checking out the [18F User Experience Design Guide](https://
 * We use an iterative process of learning and discovery informed by data
 * We coach advocates
 * We finish with the diverse needs of real people
+
+## Pillars to design research
+The foundational pillars to design research are these four things: the participants we solicit feedback from are real people who will be using our software, we talk to many users in one-on-one sessions instead of large groups, we standardize our questions so we’re getting comparable responses across different sessions and different people, and we observe and ask about behaviors instead of asking for opinions.
