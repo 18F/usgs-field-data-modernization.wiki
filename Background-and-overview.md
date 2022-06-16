@@ -4,16 +4,17 @@ Created by an act of Congress in 1879, USGS has evolved over the decades matchin
 In total, USGS Hydrologic Networks Branch (HNB) has identified approximately 13 different software tools used to collect or process data during field visits (excluding numerous vendor applications used to interrogate and program their respective sensors and data collection devices). These include 11 applications developed by WMA using 5 different programming languages; at least two of the languages are either proprietary or losing market share. Additionally, there are 6 commercial vendor applications that some of these software collection and processing tools import data from for further processing. This diversity makes the overall portfolio difficult to maintain and enhance and complicates field workflows. Converging on a common technical framework will simplify development and maintenance. Simplifying workflows, integrating applications to eliminate redundant data entry, and capturing more data directly from sensors will improve productivity and reduce errors.
 
 # Product vision / Vision statement
-**Problem:**
+
+### Problem:
 USGS has a series of field data collection applications that are used simultaneously by  hydrographers to collect water related data collection activities. As a result there are  multiple processes for data collection, field file management,  and workflow management which can cause data transcription errors, files and notes not saved, and errors in uploading data to databases. In addition, several applications are nearing the end of life. 
 
-**Vision:**
+### Vision:
 We’re unifying USGS field data collection applications to meet hydrographers’ needs now and in the future, so they can efficiently collect quality field data rather than working with software that impedes their workflows. 
 
 WMA would like to pursue the buildout of a unifying  field computing application with efficient workflows, implemented with modern technology. This will allow the USGS to retire legacy field software, reduce the maintenance burden, and position WMA for rapid adoption of new and innovative data collection methods.
 
-**Overarching modernization goals**
-These overarching monderization goals are an extension of the vision statement above:
+### Overarching modernization goals
+These overarching moderization goals are an extension of the vision statement above:
 
 * A single application accommodates all field data collection activities at monitoring locations in the water quality and quantity observing networks
 * Application provisioning includes authoritative reference lists, data, and configuration
