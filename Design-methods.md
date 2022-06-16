@@ -1,25 +1,24 @@
-# Design methods
 There isn’t a one-size-fits all approach in conducting design research. Don’t lead with a method. You want to start with identifying your research needs and questions first. This will inform which method to choose that will help you answer them.
 
 The following design methods are some of the most popular methods from different stages of a design cycle (Discover, Decide, Make, and Validate). To read more in depth about these methods and others that 18F employs, please visit [18F Methods](https://methods.18f.gov/).
 
 
-## Discover
+# Discover
 The Discover stage is the early part of the project where you’re trying to build context for the problem you’re investigating. This is where you get to know your users better and understand what they’re experiencing and their concerns. The work done in this stage will inform everything that follows.
 
-**Contextual Inquiry**
+## Contextual Inquiry
 This is where the product team unobtrusively observes participants at work, with their permission, then asks questions.
 
 Best for when there are complex activities involved and you want to learn how/why users do what they do.
 
 How to do it:
 1. Go to the places users work.
-2. Ask them what they do.
-3. Observe and ask follow up questions.
-4. Repeat with different users.
+1. Ask them what they do.
+1. Observe and ask follow up questions.
+1. Repeat with different users.
 
 
-**Design Studio**
+## Design Studio
 This is an illustration-based way to facilitate communication (and brainstorming) between a project team and stakeholders.
 
 Best for when you want to create a shared understanding and appreciation of design problems confronting the project team.
@@ -32,7 +31,7 @@ How to do it:
 5. Discuss concepts and gain consensus on next steps.
 
 
-**Stakeholder and User Interviews**
+## Stakeholder and User Interviews
 This is a wide-spanning set of semi-structured interviews with anyone who has an interest in a project’s success, including users.  
 
 Best for when you want to identify user needs early to find key insights that can shape project direction.
@@ -45,11 +44,11 @@ How to do it:
 
 
 
-## Decide
+# Decide
 Methods in the Decide stage helps you derive insights from the research you’ve gathered from the Discovery stage. From there, you’ll validate initial assumptions, develop a deeper understanding of workflows and processes, and develop design hypotheses.
 
 
-**Affinity Diagramming** 
+## Affinity Diagramming 
 This is a way of finding themes in collections of ideas, quotes, or observations.
 
 Best for when you want to draw out insights from qualitative data quickly and collaboratively.
@@ -61,7 +60,7 @@ How to do it:
 4. Give the groups a name (this is the theme).
 
 
-**Comparative Analysis** 
+## Comparative Analysis 
 This is a detailed review of existing experiences provided either by direct competitors or by related agencies or services.
 
 Best for when you want to identify opportunities, gaps in other services, and potential design patterns to adopt or avoid.
@@ -73,7 +72,7 @@ How to do it:
 4. Find design patterns that you can adopt or avoid.
 
 
-**Journey Mapping**
+## Journey Mapping
 This is a way to illustrate the touchpoints of an experience (service, app).
 
 Best for when you want to illustrate the vastness of a customer journey from start to finish.
@@ -84,10 +83,10 @@ How to do it:
 3. Discuss the journey map with stakeholders.
 
 
-## Make
+# Make
 The next stage in this is Make, where you take what you’ve learned and synthesized and create testable designs.
 
-**Prototyping** 
+## Prototyping 
 This is typically a rudimentary version, either static or functional, of something that exhibits realistic form and function.
 
 Best for when you want to enable direct examination of a design concept’s viability and to gain feedback on users’ intentions and various design elements.
@@ -98,10 +97,11 @@ How to do it:
 3. Collect feedback and iterate.
 
 
-## Validate
+# Validate
 The Validate stage is a natural extension from Make. This is where you test (and retest) your designs with users to help build the best possible product. 
 
-**Usability testing** 
+## Usability testing 
+
 This is observing people attempting to use a product.
 
 Best for when you want to learn about a given design’s challenges, opportunities, and successes.
