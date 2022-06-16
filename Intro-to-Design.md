@@ -7,7 +7,7 @@ Human-centered design is informed by design research, which is a continuous stud
 We highly recommend checking out the [18F User Experience Design Guide](https://ux-guide.18f.gov/%5C) for more information.
 
 # Values and principles
-**We value**
+### We value
 * The needs of the people we serve
 * Building trust between government and the public
 * Collaboration and community
@@ -16,7 +16,7 @@ We highly recommend checking out the [18F User Experience Design Guide](https://
 * Showing progress in weeks instead of months, months instead of years
 * Measuring our impact
 
-**Our principles**
+### Our principles
 * We start with the diverse needs of real people
 * We design together
 * We use an iterative process of learning and discovery informed by data
