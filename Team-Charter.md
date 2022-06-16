@@ -23,7 +23,7 @@ Collaboratively discuss and establish the following…
     * How is work reviewed, delivered, and accepted? Who needs to be involved?
   - Communication tools
     * What does the team use to communicate? Is it email, Slack, Microsoft Teams? Which avenues of communication should be used for quick calls vs meetings vs deliverables?
-****
+
 ## Team practice
 How can we best work together?
 * Team alignment
@@ -41,11 +41,11 @@ How can we best work together?
   - Morning to evening
 * What working habits are important to you?
 * Do you have any special needs or accommodations the team can help with?
-****
+
 ## Roles
 A typical product team requires a product owner and tech lead, but may also comprise of developers, user experience designers, researchers, business analysts, QA and support staff, etc. It’s important to define each team member’s roles and responsibilities in a team charter. Below are details of responsibilities of a product owner and a tech lead, which we explored with the USGS team. Please view the [product owner job description ](https://doimspp.sharepoint.com/:w:/s/usgs-Unified-Field-Data-Collection-App/ET2Lzmp2S-JLmOjBUAJhJlIB8f97nU4GDp4f5BncQcZ4xA?e=dqcDla)and [tech lead job description](https://doimspp.sharepoint.com/:w:/s/usgs-Unified-Field-Data-Collection-App/ERo1a22jjlhBpYPATPlcUVEB8L8LRg4-xPO5jcDHRhijrg?e=VeCdl2) to read more details.
 
-**Product Owner responsibilities**
+## Product Owner responsibilities
 This individual will maintain the product vision, organize sprints and prioritize the
 Backlog, understand user pain points.    
 
@@ -62,7 +62,7 @@ Backlog, understand user pain points.
 * Align product release and set expectations for delivery of new functionalities with business needs.
 * Help the team identify risks to ensure they are delivering the most value.
 
-**Tech Lead responsibilities**
+## Tech Lead responsibilities
 Oversee the development of high-quality, well-tested, maintainable code across an entire project life cycle, using modern software development best practices.
 
 
@@ -80,7 +80,3 @@ Oversee the development of high-quality, well-tested, maintainable code across a
 * Understand and support Agile development methodologies.
 * Participate in product meetings and stay abreast of the product vision and how they can support it.
 * Ensure that code, tools, and deployed software complies with USGS ETO technology and security standards.
-
-
-
-
