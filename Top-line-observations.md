@@ -26,6 +26,9 @@ Field staff report that overall the effort of digitizing the field data collecti
 
 While the scientific disciplines at USGS have policies on their processes, there is not a nationwide standardized process for how to gather, organize, and save data. Field staff have many tasks and processes that they need to individually remember when they are on a field trip. For new staff, there is limited support for onboarding into field work and there isn’t a national effort to lead training efforts.
 
+### Checking and disseminating data
+Field staff report a difference between the immediate time frame for publishing field data and the much longer time frame for reviewing and approving that same data. More data integrity checks when entering data in the field reduce this difference and increase data quality, saving time, effort, and money that is spent on correcting mistakes that do happen.
+
 ## Recommendations
 The work that’s been done in digitizing the collection workflow has improved hydrographers’ workload immensely while also reducing errors. Progress has been on an as-needed basis and is largely community-driven, which has encouraged innovation and a direct connection between users and developers. However, working organically has resulted in a complex ecosystem of software that puts more work on hydrographers when submitting their data. Additionally, software teams don’t have a standardized way of working and are siloed, which forces reactive rather than proactive work. 
 
