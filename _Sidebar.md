@@ -5,7 +5,7 @@
   - [Contract kick-off](https://github.com/18F/usgs-field-data-modernization/wiki/Contract-kick-off)
   - [Team charter](https://github.com/18F/usgs-field-data-modernization/wiki/Team-Charter)
   - [Code of conduct](https://github.com/18F/usgs-field-data-modernization/wiki/Code-of-Conduct)
-- Technology
+- [Technology](https://github.com/18F/usgs-field-data-modernization/wiki/Technology-Decision-Making)
   - [Technology stacks](https://github.com/18F/usgs-field-data-modernization/wiki/Possible-Technology-Stacks)
   - [Modular architecture](https://github.com/18F/usgs-field-data-modernization/wiki/Modular-Architecture)
   - [Data flow diagram](https://github.com/18F/usgs-field-data-modernization/wiki/Data-Flow-Diagram)
